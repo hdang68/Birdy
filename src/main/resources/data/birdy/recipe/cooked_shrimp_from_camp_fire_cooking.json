@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:campfire_cooking",
+  "category": "food",
+  "ingredient": {
+    "item": "birdy:raw_shrimp"
+  },
+  "result": {
+    "id": "birdy:cooked_shrimp",
+    "count": 1
+  },
+  "experience": 0.35,
+  "cookingtime": 600
+}

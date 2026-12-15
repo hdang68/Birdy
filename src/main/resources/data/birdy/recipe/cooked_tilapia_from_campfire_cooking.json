@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:campfire_cooking",
+  "category": "food",
+  "ingredient": {
+    "item": "birdy:raw_tilapia"
+  },
+  "result": {
+    "id": "minecraft:cooked_cod"
+  },
+  "experience": 0.35,
+  "cookingtime": 600
+}

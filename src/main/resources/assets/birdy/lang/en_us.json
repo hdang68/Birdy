@@ -1,0 +1,78 @@
+{
+  "entity.birdy.kingfisher": "Kingfisher",
+  "entity.birdy.pigeon": "Pigeon",
+  "entity.birdy.raven": "Raven",
+  "entity.birdy.swallow": "Swallow",
+  "entity.birdy.sparrow": "Sparrow",
+  "entity.birdy.eagle": "Eagle",
+  "entity.birdy.vulture": "Vulture",
+
+  "entity.birdy.grizzly_bear": "Grizzly Bear",
+  "entity.birdy.tiger": "Tiger",
+  "entity.birdy.lion": "Lion",
+  "entity.birdy.elephant": "Elephant",
+  "entity.birdy.mouse": "Mouse",
+  "entity.birdy.scarecrow": "Scarecrow",
+
+  "entity.birdy.rooster": "Rooster",
+  "entity.birdy.hen": "Hen",
+  "entity.birdy.chick": "Chick",
+  "entity.birdy.duck": "Duck",
+  "entity.birdy.crocodile": "Crocodile",
+  "entity.birdy.nest_entity": "Nest",
+  "entity.birdy.custom_cow": "Cow",
+  "entity.birdy.custom_pig": "Pig",
+  "entity.birdy.custom_sheep": "Sheep",
+  "entity.birdy.custom_goat": "Goat",
+
+  "entity.birdy.king_crab": "King Crab",
+  "entity.birdy.lobster": "Lobster",
+  "entity.birdy.crab": "Crab",
+  "entity.birdy.shrimp": "Shrimp",
+
+  "entity.birdy.anglerfish": "Anglerfish",
+  "entity.birdy.anchovy": "Anchovy",
+  "entity.birdy.halibut": "Halibut",
+  "entity.birdy.grouper": "Grouper",
+  "entity.birdy.catfish": "Catfish",
+  "entity.birdy.trout": "Trout",
+  "entity.birdy.tilapia": "Tilapia",
+  "entity.birdy.snapper": "Snapper",
+  "entity.birdy.piranha": "Piranha",
+
+  "item.birdy.scarecrow_spawn_egg": "Scarecrow Spawn Egg",
+  "item.birdy.elephant_spawn_egg": "Elephant Spawn Egg",
+  "item.birdy.duck_spawn_egg": "Duck Spawn Egg",
+  "item.birdy.crocodile_spawn_egg": "Crocodile Spawn Egg",
+  "item.birdy.duck_egg": "Duck Egg",
+
+  "item.minecraft.cooked_cod": "Cooked Fish",
+
+  "item.birdy.raw_anchovy": "Raw Anchovy",
+  "item.birdy.cooked_anchovy": "Cooked Anchovy",
+  "item.birdy.raw_halibut": "Raw Halibut",
+  "item.birdy.raw_grouper": "Raw Grouper",
+  "item.birdy.raw_catfish": "Raw Catfish",
+  "item.birdy.raw_trout": "Raw Trout",
+  "item.birdy.raw_tilapia": "Raw Tilapia",
+  "item.birdy.raw_snapper": "Raw Snapper",
+  "item.birdy.raw_piranha": "Raw Piranha",
+
+  "item.birdy.raw_crab": "Raw Crab",
+  "item.birdy.cooked_crab": "Cooked Crab",
+  "item.birdy.raw_shrimp": "Raw Shrimp",
+  "item.birdy.cooked_shrimp": "Cooked Shrimp",
+
+  "item.birdy.nest_block": "Nest",
+  "item.birdy.excrement": "Dung",
+
+  "block.birdy.chicken_egg_block": "Clutch of Eggs",
+  "block.birdy.duck_egg_block": "Clutch of Duck Eggs",
+  "block.birdy.nest_block": "Nest",
+  "block.birdy.rich_farmland": "Rich Farmland",
+  "block.birdy.excrement": "Dung",
+
+  "subtitles.birdy.eagle_ambient": "Eagle screeches",
+  "subtitles.birdy.vulture_ambient": "Vulture calls",
+  "subtitles.entity.rooster.crow": "Rooster crows"
+}

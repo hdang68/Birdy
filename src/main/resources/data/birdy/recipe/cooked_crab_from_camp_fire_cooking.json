@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:campfire_cooking",
+  "category": "food",
+  "ingredient": {
+    "item": "birdy:raw_crab"
+  },
+  "result": {
+    "id": "birdy:cooked_crab",
+    "count": 1
+  },
+  "experience": 0.35,
+  "cookingtime": 600
+}

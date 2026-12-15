@@ -1,0 +1,9 @@
+{
+  "replace": false,
+  "values": [
+    "birdy:king_crab",
+    "birdy:lobster",
+    "birdy:crab",
+    "birdy:shrimp"
+  ]
+}

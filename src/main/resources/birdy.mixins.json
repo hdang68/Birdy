@@ -1,0 +1,42 @@
+{
+	"required": true,
+	"package": "birdy.mixin",
+	"compatibilityLevel": "JAVA_21",
+	"mixins": [
+		"TameableEntityMixin",
+		"WolfEntityMixin",
+		"FollowOwnerGoalMixin",
+		"CatEntityMixin",
+		"LivingEntityMixin",
+		"OcelotEntityMixin",
+		"AnimalEntityMixin",
+		"SpiderEntityMixin",
+		"CowSpawnMixin",
+		"CowBreedMixin",
+		"AnimalBreedingMixin",
+		"CowGenderMixin",
+		"AnimalMateGoalMixin",
+		"ChickenSpawnMixin",
+		"EggItemMixin",
+		"EggEntityMixin",
+		"PigSpawnMixin",
+		"SheepSpawnMixin",
+		"SheepEntityMixin",
+		"GoatSpawnMixin",
+		"CropBlockMixin",
+		"CropGrowthMixin",
+		"BoneMealItemMixin",
+		"RabbitEntityMixin",
+		"AbstractHorseEntityMixin",
+		"FarmlandBlockMixin"
+	],
+	"client": [
+		"ClientPlayerEntityMixin"
+	],
+	"injectors": {
+		"defaultRequire": 1
+	},
+	"overwrites": {
+		"requireAnnotations": true
+	}
+}

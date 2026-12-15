@@ -1,0 +1,33 @@
+{
+  "entity.kingfisher.ambient": {
+    "sounds": [ "birdy:entity/bird/kingfisher" ]
+  },
+  "entity.pigeon.ambient": {
+    "sounds": [ "birdy:entity/bird/pigeon" ]
+  },
+  "entity.raven.ambient": {
+    "sounds": [ "birdy:entity/bird/raven" ]
+  },
+  "entity.sparrow.ambient": {
+    "sounds": [ "birdy:entity/bird/sparrow" ]
+  },
+
+    "eagle_ambient": {
+      "subtitle": "subtitles.birdy.eagle_ambient",
+      "sounds": [
+        "birdy:entity/eagle/ambient"
+      ]
+    },
+  "vulture_ambient": {
+    "subtitle": "subtitles.birdy.vulture_ambient",
+    "sounds": [
+      "birdy:entity/vulture/ambient"
+    ]
+  },
+  "entity.rooster.crow": {
+    "category": "neutral",
+    "subtitle": "subtitles.entity.rooster.crow",
+    "sounds": [
+      "birdy:entity/roostercrow"
+    ]
+  }}

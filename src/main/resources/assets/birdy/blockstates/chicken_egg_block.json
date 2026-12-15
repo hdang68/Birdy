@@ -1,0 +1,16 @@
+{
+  "multipart": [
+    {
+      "when": { "eggs": 1 },
+      "apply": { "model": "birdy:block/chicken_egg_block_1" }
+    },
+    {
+      "when": { "eggs": 2 },
+      "apply": { "model": "birdy:block/chicken_egg_block_2" }
+    },
+    {
+      "when": { "eggs": 3 },
+      "apply": { "model": "birdy:block/chicken_egg_block_3" }
+    }
+  ]
+}

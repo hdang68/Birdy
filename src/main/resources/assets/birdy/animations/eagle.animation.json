@@ -1,0 +1,257 @@
+{
+	"format_version": "1.8.0",
+	"animations": {
+		"fly": {
+			"loop": true,
+			"animation_length": 0.5,
+			"bones": {
+				"head": {
+					"rotation": {
+						"vector": [55, 0, 0]
+					},
+					"position": {
+						"vector": [0, 0, -1]
+					}
+				},
+				"leftwing": {
+					"rotation": {
+						"0.0": {
+							"vector": [0, 0, 0]
+						},
+						"0.125": {
+							"vector": [0, 0, 60]
+						},
+						"0.375": {
+							"vector": [0, 0, -60]
+						},
+						"0.5": {
+							"vector": [0, 0, 0]
+						}
+					}
+				},
+				"rightwing": {
+					"rotation": {
+						"0.0": {
+							"vector": [0, 0, 0]
+						},
+						"0.125": {
+							"vector": [0, 0, -60]
+						},
+						"0.375": {
+							"vector": [0, 0, 60]
+						},
+						"0.5": {
+							"vector": [0, 0, 0]
+						}
+					}
+				},
+				"closewings": {
+					"scale": {
+						"vector": [0, 0, 0]
+					}
+				},
+				"leftleg": {
+					"rotation": {
+						"vector": [42.5, 0, 0]
+					}
+				},
+				"rightleg": {
+					"rotation": {
+						"vector": [42.5, 0, 0]
+					}
+				},
+				"tophead": {
+					"rotation": {
+						"vector": [-22.5, 0, 0]
+					}
+				},
+				"root": {
+					"rotation": {
+						"vector": [12.5, 0, 0]
+					}
+				},
+				"tail": {
+					"rotation": {
+						"vector": [17.5, 0, 0]
+					}
+				},
+				"chest": {
+					"position": {
+						"vector": [0, -0.2, 0.3]
+					}
+				}
+			}
+		},
+		"walk": {
+			"loop": true,
+			"animation_length": 0.4167,
+			"bones": {
+				"head": {
+					"rotation": {
+						"0.0": {
+							"vector": [0, 0, 0]
+						},
+						"0.2315": {
+							"vector": [15, 0, 0]
+						},
+						"0.4167": {
+							"vector": [0, 0, 0]
+						}
+					}
+				},
+				"openwings": {
+					"scale": {
+						"vector": [0, 0, 0]
+					}
+				},
+				"rightleg": {
+					"rotation": {
+						"0.0": {
+							"vector": [0, 0, 0]
+						},
+						"0.0926": {
+							"vector": [15, 0, 0]
+						},
+						"0.3704": {
+							"vector": [0, 0, 0]
+						}
+					}
+				},
+				"leftleg": {
+					"rotation": {
+						"0.0": {
+							"vector": [0, 0, 0]
+						},
+						"0.0926": {
+							"vector": [15, 0, 0]
+						},
+						"0.3704": {
+							"vector": [0, 0, 0]
+						}
+					}
+				},
+				"root": {
+					"position": {
+						"0.0": {
+							"vector": [0, 0, 0]
+						},
+						"0.0926": {
+							"vector": [0, -0.6, 0]
+						},
+						"0.2315": {
+							"vector": [0, 0.7, 0]
+						},
+						"0.3704": {
+							"vector": [0, 0, 0]
+						}
+					}
+				},
+				"tail": {
+					"rotation": {
+						"0.0": {
+							"vector": [0, 0, 0]
+						},
+						"0.2315": {
+							"vector": [10, 0, 0]
+						},
+						"0.4167": {
+							"vector": [0, 0, 0]
+						}
+					}
+				},
+				"righttalon": {
+					"rotation": {
+						"0.0": {
+							"vector": [0, 0, 0]
+						},
+						"0.0926": {
+							"vector": [-10, 0, 0]
+						},
+						"0.3704": {
+							"vector": [0, 0, 0]
+						}
+					}
+				},
+				"lefttalon": {
+					"rotation": {
+						"0.0": {
+							"vector": [0, 0, 0]
+						},
+						"0.0926": {
+							"vector": [-10, 0, 0]
+						},
+						"0.3704": {
+							"vector": [0, 0, 0]
+						}
+					}
+				}
+			}
+		},
+		"attack": {
+			"animation_length": 1,
+			"bones": {
+				"head": {
+					"rotation": {
+						"vector": [52.5, 0, 0]
+					},
+					"position": {
+						"vector": [0, 0, -1]
+					}
+				},
+				"leftwing": {
+					"rotation": {
+						"vector": [0, 0, 25]
+					}
+				},
+				"rightwing": {
+					"rotation": {
+						"vector": [0, 0, -25]
+					}
+				},
+				"closewings": {
+					"scale": {
+						"vector": [0, 0, 0]
+					}
+				},
+				"rightleg": {
+					"rotation": {
+						"vector": [-15, 0, 0]
+					}
+				},
+				"leftleg": {
+					"rotation": {
+						"vector": [-15, 0, 0]
+					}
+				},
+				"tophead": {
+					"rotation": {
+						"vector": [17.5, 0, 0]
+					},
+					"position": {
+						"vector": [0, -0.8, 0]
+					}
+				},
+				"root": {
+					"rotation": {
+						"vector": [-37.5, 0, 0]
+					}
+				},
+				"chest": {
+					"rotation": {
+						"vector": [12.5, 0, 0]
+					}
+				}
+			}
+		},
+		"idle": {
+			"loop": true,
+			"bones": {
+				"openwings": {
+					"scale": {
+						"vector": [0, 0, 0]
+					}
+				}
+			}
+		}
+	}
+}

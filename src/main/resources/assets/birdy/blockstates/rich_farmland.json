@@ -1,0 +1,28 @@
+{
+  "variants": {
+    "moisture=0,nutrition=1": { "model": "birdy:block/rich_farmland" },
+    "moisture=0,nutrition=2": { "model": "birdy:block/rich_farmland" },
+    "moisture=0,nutrition=3": { "model": "birdy:block/rich_farmland" },
+    "moisture=1,nutrition=1": { "model": "birdy:block/rich_farmland" },
+    "moisture=1,nutrition=2": { "model": "birdy:block/rich_farmland" },
+    "moisture=1,nutrition=3": { "model": "birdy:block/rich_farmland" },
+    "moisture=2,nutrition=1": { "model": "birdy:block/rich_farmland" },
+    "moisture=2,nutrition=2": { "model": "birdy:block/rich_farmland" },
+    "moisture=2,nutrition=3": { "model": "birdy:block/rich_farmland" },
+    "moisture=3,nutrition=1": { "model": "birdy:block/rich_farmland" },
+    "moisture=3,nutrition=2": { "model": "birdy:block/rich_farmland" },
+    "moisture=3,nutrition=3": { "model": "birdy:block/rich_farmland" },
+    "moisture=4,nutrition=1": { "model": "birdy:block/rich_farmland" },
+    "moisture=4,nutrition=2": { "model": "birdy:block/rich_farmland" },
+    "moisture=4,nutrition=3": { "model": "birdy:block/rich_farmland" },
+    "moisture=5,nutrition=1": { "model": "birdy:block/rich_farmland" },
+    "moisture=5,nutrition=2": { "model": "birdy:block/rich_farmland" },
+    "moisture=5,nutrition=3": { "model": "birdy:block/rich_farmland" },
+    "moisture=6,nutrition=1": { "model": "birdy:block/rich_farmland" },
+    "moisture=6,nutrition=2": { "model": "birdy:block/rich_farmland" },
+    "moisture=6,nutrition=3": { "model": "birdy:block/rich_farmland" },
+    "moisture=7,nutrition=1": { "model": "birdy:block/rich_farmland_moist" },
+    "moisture=7,nutrition=2": { "model": "birdy:block/rich_farmland_moist" },
+    "moisture=7,nutrition=3": { "model": "birdy:block/rich_farmland_moist" }
+  }
+}

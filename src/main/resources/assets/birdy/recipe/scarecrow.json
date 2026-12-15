@@ -1,0 +1,20 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "S": {
+      "item": "minecraft:stick"
+    },
+    "P": {"item": "minecraft:pumkin"},
+    "H": {"item": "minecraft:hay_bale"}
+  },
+  "pattern": [
+    " P ",
+    "SHS",
+    " S "
+  ],
+  "result": {
+    "count": 1,
+    "id": "birdy:scarecrow"
+  }
+}
